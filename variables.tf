@@ -43,7 +43,7 @@ variable "force_rebuild_id" {
 }
 
 variable "os_compatibility" {
-  description = "The operating system of Terrafrom environment. Accepts 'unix' or 'windows'."
+  description = "The operating system of the Terraform environment. Accepts 'unix' or 'windows'."
   type        = string
   default     = "unix"
 
